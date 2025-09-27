@@ -1,15 +1,9 @@
-import { Component } from '@angular/core';
+import { Component } from "@angular/core";
 
 @Component({
-  selector: 'app-root',
-  template: `
-    <h1>Welcome to {{title}}!</h1>
-
-    <router-outlet />
-  `,
+  selector: "app-root",
+  templateUrl: "app.component.html",
   standalone: false,
-  styles: []
+  styles: [],
 })
-export class AppComponent {
-  title = 'ng-pokemon-app';
-}
+export class AppComponent {}
